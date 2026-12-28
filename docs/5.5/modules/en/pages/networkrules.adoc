@@ -1,6 +1,6 @@
 = Network Rules
 :description: Create, edit, and delete network rules to control allowed and denied application connections using CLI or REST API
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /05.policy/05.networkrules/05.networkrules.md
 :page-opendocs-slug:  /policy/networkrules
@@ -50,7 +50,7 @@ ____
 +
 --
 ____
-Enter applications for {product-name} to allow or deny. {product-name} understands deep application behavior and will analyze the payload to determine application protocols. Protocols include HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgresSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached and gRPC.
+Enter applications for {product-name} to allow or deny. {product-name} understands deep application behavior and will analyze the payload to determine application protocols. Protocols include HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgreSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached and gRPC.
 ____
 
 [NOTE]

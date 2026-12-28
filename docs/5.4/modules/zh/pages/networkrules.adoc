@@ -1,6 +1,6 @@
 = 网络规则
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /05.policy/05.networkrules/05.networkrules.md
 :page-opendocs-slug:  /policy/networkrules
@@ -48,7 +48,7 @@ ____
 +
 --
 ____
-输入应用程序以 {product-name} 允许或拒绝。 {product-name} 理解深层应用行为，并将分析有效负载以确定应用协议。协议包括 HTTP、HTTPS、SSL、SSH、DNS、DNCP、NTP、TFTP、ECHO、RTSP、SIP、MySQL、Redis、Zookeeper、Cassandra、MongoDB、PostgresSQL、Kafka、Couchbase、ActiveMQ、ElasticSearch、RabbitMQ、Radius、VoltDB、Consul、Syslog、Etcd、Spark、Apache、Nginx、Jetty、NodeJS、Oracle、MSSQL、Memcached 和 gRPC。
+输入应用程序以 {product-name} 允许或拒绝。 {product-name} 理解深层应用行为，并将分析有效负载以确定应用协议。协议包括 HTTP、HTTPS、SSL、SSH、DNS、DNCP、NTP、TFTP、ECHO、RTSP、SIP、MySQL、Redis、Zookeeper、Cassandra、MongoDB、PostgreSQL、Kafka、Couchbase、ActiveMQ、ElasticSearch、RabbitMQ、Radius、VoltDB、Consul、Syslog、Etcd、Spark、Apache、Nginx、Jetty、NodeJS、Oracle、MSSQL、Memcached 和 gRPC。
 ____
 
 [NOTE]

@@ -1,6 +1,6 @@
 = Reglas de red
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /05.policy/05.networkrules/05.networkrules.md
 :page-opendocs-slug:  /policy/networkrules
@@ -48,7 +48,7 @@ ____
 +
 --
 ____
-Introduce aplicaciones para {product-name} para permitir o denegar. {product-name} entiende el comportamiento profundo de las aplicaciones y analizará la carga útil para determinar los protocolos de aplicación. Los protocolos incluyen HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgresSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached y gRPC.
+Introduce aplicaciones para {product-name} para permitir o denegar. {product-name} entiende el comportamiento profundo de las aplicaciones y analizará la carga útil para determinar los protocolos de aplicación. Los protocolos incluyen HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgreSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached y gRPC.
 ____
 
 [NOTE]

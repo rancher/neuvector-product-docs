@@ -1,7 +1,7 @@
 = Deploy Using ConfigMap
 :description: Deploy SUSE® Security containers using a Kubernetes ConfigMap to automate configuration with settings, integrations, and reload options to manage updates
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2025-01-10
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /02.deploying/01.production/01.configmap/01.configmap.md
 :page-opendocs-slug: /deploying/production/configmap
@@ -521,7 +521,7 @@ Note the removal of the pipe character below if using configmap sections in a se
 [,yaml]
 ----
 secret:
-    # NOTE: files defined here have preferrence over the ones defined in the configmap section
+    # NOTE: files defined here have preference over the ones defined in the configmap section
     enabled: true
     data:
       eulainitcfg.yaml:
