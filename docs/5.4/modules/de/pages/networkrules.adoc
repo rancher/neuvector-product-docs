@@ -1,6 +1,6 @@
 = Netzwerkregeln
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /05.policy/05.networkrules/05.networkrules.md
 :page-opendocs-slug:  /richtlinie/netzwerkregeln
@@ -48,7 +48,7 @@ ____
 +
 --
 ____
-Geben Sie Anwendungen für {product-name} ein, um sie zu erlauben oder zu verweigern. {product-name} versteht das tiefgehende Anwendungsverhalten und analysiert die Nutzlast, um die Anwendungsprotokolle zu bestimmen. Protokolle umfassen HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgresSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached und gRPC.
+Geben Sie Anwendungen für {product-name} ein, um sie zu erlauben oder zu verweigern. {product-name} versteht das tiefgehende Anwendungsverhalten und analysiert die Nutzlast, um die Anwendungsprotokolle zu bestimmen. Protokolle umfassen HTTP, HTTPS, SSL, SSH, DNS, DNCP, NTP, TFTP, ECHO, RTSP, SIP, MySQL, Redis, Zookeeper, Cassandra, MongoDB, PostgreSQL, Kafka, Couchbase, ActiveMQ, ElasticSearch, RabbitMQ, Radius, VoltDB, Consul, Syslog, Etcd, Spark, Apache, Nginx, Jetty, NodeJS, Oracle, MSSQL, Memcached und gRPC.
 ____
 
 [NOTE]

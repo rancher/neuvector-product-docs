@@ -1,6 +1,6 @@
 = Enterprise Multi-Cluster Management
 :description: Manage enterprise multi-cluster deployments using the SUSE Security console by promoting primary clusters and joining remote clusters with tokens,
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /04.navigation/02.multicluster/02.multicluster.md
 :page-opendocs-slug:  /navigation/multicluster
@@ -79,7 +79,7 @@ The cluster service port `11443` is only accessible after enabling the `fed-mast
 
 [IMPORTANT]
 ====
-The URL for the `curl` command depends on how the `fed-master` services is exposed. If an `ingress` service is configured, it's not neccessary to specify a port.
+The URL for the `curl` command depends on how the `fed-master` services is exposed. If an `ingress` service is configured, it's not necessary to specify a port.
 ====
 
 [,shell]
@@ -100,7 +100,7 @@ The cluster service port `10443` is shared between `REST API` and the `fed-manag
 
 [IMPORTANT]
 ====
-The URL for the `curl` command depends on how the `fed-managed` services is exposed. If an `ingress` service is configured, it's not neccessary to specify a port.
+The URL for the `curl` command depends on how the `fed-managed` services is exposed. If an `ingress` service is configured, it's not necessary to specify a port.
 ====
 
 [,shell]

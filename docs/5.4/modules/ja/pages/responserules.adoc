@@ -1,6 +1,6 @@
 = 応答ルール
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /05.policy/08.responserules/08.responserules.md
 :page-opendocs-slug:  /policy/responserules
@@ -186,7 +186,7 @@ Scanner.Leave
 Scan.Failed
 Scan.Succeeded
 Docker.CIS.Benchmark.Failed
-Kubenetes.CIS.Benchmark.Failed
+Kubernetes.CIS.Benchmark.Failed
 License.Update
 License.Expire
 License.Remove
@@ -208,13 +208,13 @@ Configuration.Import
 Configuration.Export
 Configuration.Import.Failed
 Configuration.Export.Failed
-Cloud.Scan.Normal // for cloud scan nomal ret
+Cloud.Scan.Normal // for cloud scan normal ret
 Cloud.Scan.Alert  // for cloud scan ret with alert
 Cloud.Scan.Fail   // for cloud scan fail
 Group.Auto.Remove
 Agent.Memory.Pressure
 Controller.Memory.Pressure
-Kubenetes.{product-name}.RBAC
+Kubernetes.{product-name}.RBAC
 Group.Auto.Promote
 User.Password.Alert
 ----

@@ -1,6 +1,6 @@
 = Befehlszeile
 :page-languages: [en, de, es, fr, ja, pt, zh]
-:revdate: 2024-09-27
+:revdate: 2026-12-28
 :page-revdate: {revdate}
 :page-opendocs-origin: /12.troubleshooting/02.cli/02.cli.md
 :page-opendocs-slug:  /troubleshooting/cli
@@ -80,7 +80,7 @@ MODES:
 [,shell]
 ----
 > set controller <leader_controller_id> debug
-  Turn off debug mdoe.
+  Turn off debug mode.
 ----
 
 Weitere Befehle der Kommandozeilenschnittstelle sind unten aufgeführt.
